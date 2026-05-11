@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/mindscape_cli/__init__.py
+src/mindscape_cli/__main__.py
+src/mindscape_cli/analyzers.py
+src/mindscape_cli/cli.py
+src/mindscape_cli/core.py
+src/mindscape_cli.egg-info/PKG-INFO
+src/mindscape_cli.egg-info/SOURCES.txt
+src/mindscape_cli.egg-info/dependency_links.txt
+src/mindscape_cli.egg-info/entry_points.txt
+src/mindscape_cli.egg-info/top_level.txt

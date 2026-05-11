@@ -1,0 +1,2 @@
+[console_scripts]
+mindscape = mindscape_cli.cli:main
